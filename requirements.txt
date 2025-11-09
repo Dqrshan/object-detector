@@ -1,0 +1,5 @@
+ultralytics
+openvino
+openvino-dev
+opencv-python
+numpy
